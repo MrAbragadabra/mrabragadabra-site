@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070a0a">
+  <meta name="description" content="MrAbragadabra — личное цифровое пространство.">
+  <title>MrAbragadabra — За пределами обыденного</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="scene.js" defer></script>
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true">
+    <svg class="waves" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="upper" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#050909"/><stop offset=".75" stop-color="#0a211d"/><stop offset="1" stop-color="#0a6954"/></linearGradient>
+        <linearGradient id="lower" x1=".5" y1="0" x2=".6" y2="1"><stop stop-color="#007a60"/><stop offset=".35" stop-color="#09251f"/><stop offset="1" stop-color="#050909"/></linearGradient>
+        <linearGradient id="edge"><stop stop-color="#00e7b6" stop-opacity="0"/><stop offset=".55" stop-color="#36f5c5"/><stop offset="1" stop-color="#00d9a0" stop-opacity="0"/></linearGradient>
+        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+      </defs>
+      <g class="wave wave-top"><path d="M-150-100H720C635 94 485 145 308 143 111 139 70 214-90 341Z" fill="#0c1212"/><path d="M-150-100H570C508 74 424 141 264 132 89 122 39 166-90 268Z" fill="url(#upper)"/><path d="M-90 268C39 166 89 122 264 132 424 141 508 74 570-100" fill="none" stroke="url(#edge)" stroke-width="13" filter="url(#glow)"/><path d="M-90 268C39 166 89 122 264 132 424 141 508 74 570-100" fill="none" stroke="url(#edge)" stroke-width="2"/></g>
+      <g class="wave wave-bottom"><path d="M288 1000C563 878 675 656 876 730 1103 814 1293 995 1700 588V1000Z" fill="#101919"/><path d="M370 1000C628 863 703 648 901 721 1121 803 1337 979 1700 600V1000Z" fill="url(#lower)"/><path d="M370 1000C628 863 703 648 901 721 1121 803 1337 979 1700 600" fill="none" stroke="url(#edge)" stroke-width="10" filter="url(#glow)"/><path d="M370 1000C628 863 703 648 901 721 1121 803 1337 979 1700 600" fill="none" stroke="url(#edge)" stroke-width="1.6"/></g>
+    </svg>
+    <svg class="fallback" viewBox="0 0 800 800" aria-hidden="true"><defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1010"/><stop offset=".2" stop-color="#444f50"/><stop offset=".33" stop-color="#e4efed"/><stop offset=".4" stop-color="#17201e"/><stop offset=".68" stop-color="#090d0d"/><stop offset=".83" stop-color="#a8b8b7"/><stop offset="1" stop-color="#0a1110"/></linearGradient></defs><g transform="rotate(-36 410 400)"><ellipse cx="410" cy="265" rx="290" ry="135" fill="none" stroke="url(#metal)" stroke-width="70"/><ellipse cx="410" cy="265" rx="325" ry="170" fill="none" stroke="#00e8b3" stroke-width="2" opacity=".8"/><ellipse cx="410" cy="550" rx="290" ry="135" fill="none" stroke="url(#metal)" stroke-width="70"/><ellipse cx="410" cy="550" rx="325" ry="170" fill="none" stroke="#00e8b3" stroke-width="2" opacity=".8"/></g></svg>
+    <canvas id="scene"></canvas>
+    <div class="veil"></div>
+  </div>
+  <main class="page">
+    <section class="hero" aria-labelledby="identity">
+      <div class="accent" aria-hidden="true"></div>
+      <h1 id="identity">MrAbragadabra</h1>
+      <p class="tagline"><span aria-hidden="true"></span>За пределами обыденного.</p>
+      <nav class="links" aria-label="Социальные сети">
+        <a class="social primary" href="https://github.com/MrAbragadabra" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.64 1.22 3.28.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.7 10.7 0 0 1 5.65 0c2.15-1.45 3.1-1.15 3.1-1.15.62 1.55.23 2.69.12 2.98.72.79 1.16 1.8 1.16 3.03 0 4.32-2.64 5.28-5.15 5.56.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></svg>
+          <span>GitHub</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+        <a class="social secondary" id="telegram" aria-disabled="true" title="Ссылка Telegram пока не указана">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.8 3.2 2.4 10.7c-1.3.5-1.3 1.3-.2 1.6l5 1.6 1.9 5.9c.2.6.1.8.8.8.5 0 .7-.2 1-.5l2.4-2.3 5.1 3.8c.9.5 1.6.2 1.8-.9L23.5 5c.3-1.4-.5-2.1-1.7-1.8ZM8 13.5 19.3 6.4c.6-.4 1.2-.2.7.2l-9.3 8.4-.4 3.8Z"/></svg>
+          <span>Telegram</span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+        </a>
+      </nav>
+    </section>
+    <footer><span class="corner" aria-hidden="true"></span><span class="domain">mrabragadabra.ru</span><span class="rule" aria-hidden="true"></span><button class="motion" type="button" aria-label="Приостановить анимацию" aria-pressed="false" title="Приостановить анимацию"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path class="pause-icon" d="M9 5v14M15 5v14"/><path class="play-icon" d="m9 5 11 7-11 7Z"/></svg></button></footer>
+  </main>
+</body>
+</html>
