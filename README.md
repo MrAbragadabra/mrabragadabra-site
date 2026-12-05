@@ -6,7 +6,7 @@
 
 Личное цифровое пространство на пересечении кода, дизайна и эксперимента.
 
-[Сайт ↗](https://mrabragadabra.github.io/mrabragadabra-site/) · [GitHub ↗](https://github.com/MrAbragadabra) · [Telegram ↗](https://mrabragadabra.t.me)
+[Сайт ↗](https://mrabragadabra.ru/) · [GitHub ↗](https://github.com/MrAbragadabra) · [Telegram ↗](https://mrabragadabra.t.me)
 
 </div>
 
