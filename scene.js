@@ -1,14 +1,5 @@
 (() => {
   'use strict';
-  const TELEGRAM_URL = '';
-  const telegram = document.getElementById('telegram');
-  if (/^https:\/\/t\.me\/[A-Za-z0-9_]+$/.test(TELEGRAM_URL)) {
-    telegram.href = TELEGRAM_URL;
-    telegram.target = '_blank';
-    telegram.rel = 'noopener noreferrer';
-    telegram.removeAttribute('aria-disabled');
-    telegram.removeAttribute('title');
-  }
   const canvas = document.getElementById('scene');
   const toggle = document.querySelector('.motion');
   const media = matchMedia('(prefers-reduced-motion: reduce)');
